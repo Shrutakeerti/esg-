@@ -1,0 +1,6 @@
+WERKS,MATNR,MAKTX,MENGE,MEINS,BUDAT,LIFNR,NAME1
+1000,MAT001,Diesel fuel for backup generator,500,L,20240115,100234,Shell Energy Ltd
+1000,MAT002,Fleet vehicle diesel,1200,L,20240120,100234,Shell Energy Ltd
+2000,MAT003,Purchased electricity MWh,2.5,MWH,20240201,200111,GridCo Utilities
+1000,MAT004,Natural gas stationary,800,M3,20240210,100567,GasCorp
+2000,MAT005,Office supplies procurement,50,ST,20240215,300999,Staples Inc
