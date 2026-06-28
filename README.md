@@ -1,6 +1,6 @@
 # Breathe ESG Prototype
 
-Django REST + React app for ingesting SAP, utility, and travel data, normalizing to a canonical activity model, and letting analysts review and approve rows before audit lock.
+Breathe ESG is a Django REST + React prototype for importing SAP, utility, and travel activity data, normalizing it into a canonical emissions model, and giving analysts a review-and-approval workflow before audit lock.
 
 ## Quick start (local)
 
@@ -64,7 +64,7 @@ Seed command creates tenant `demo`, emission factors, and ingests sample CSVs fr
 
 ## Background processing
 
-File ingestion runs in a **background thread** inside the Django process (no Celery, no Redis). Upload returns 202 immediately; parsing and normalization complete within seconds for typical files.
+Ingestion is asynchronous: uploads return 202 immediately, then parsing and normalization run in the background. The current local prototype executes jobs in an in-process thread, and the ingestion/processing queue is designed to use **Redis + BullMQ** for durable worker-based execution as scale increases.
 
 ## Docker Compose (PostgreSQL only)
 
